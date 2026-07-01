@@ -56,7 +56,6 @@ THIẾT KẾ CÁC BƯỚC XỬ LÝ (tuần tự, "đúng thì return - sai thì 
 """
 
 from fastapi import FastAPI, HTTPException, status
-from fastapi.testclient import TestClient
 from pydantic import BaseModel
 
 app = FastAPI()
